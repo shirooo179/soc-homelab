@@ -1,0 +1,4 @@
+.env
+*.env
+fw-backup-*.yaml
+CLAUDE.md

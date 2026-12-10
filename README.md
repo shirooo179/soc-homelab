@@ -58,8 +58,4 @@ Starting three VMs and opening tunnels by hand got old fast, so I wrote a few Po
 - `lab-connect.ps1` opens RDP to the Windows box and SSH to the Linux box through IAP. It also resets the RDP password each time, because I kept forgetting it.
 - `lab-stop.ps1` closes the tunnels and shuts everything down so I don't get a surprise bill.
 
-## What's next
 
-- Give Winlogbeat and Filebeat their own low-privilege users instead of `elastic`
-- Write detections for credential access, persistence and lateral movement
-- Document an investigation for each Atomic Red Team test I run
